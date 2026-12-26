@@ -18,6 +18,10 @@ Each score is the mean over seeds 42, 7 and 13 on the synthetic V6 English test 
 
 Span F1 measures how well the model identifies labeled pieces of text. Final order exact match (EM) requires the whole reconstructed order to match. Even with frozen embeddings, only **43.13%** of held-out orders matched exactly. That gap is why I reported both metrics.
 
+## Experiment History
+
+I initially experimented with earlier versions of the dataset before repeating the comparison on V6, the final dataset used in the project. The results presented here are from V6.
+
 ## Files
 
 - [Experiment notebook](notebooks/odri_deberta_dataset_v6_experiment.ipynb) — analysis of saved runs and my Transformer encoder code.
